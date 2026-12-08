@@ -25,7 +25,7 @@ def read_number(prompt):
             print("Ошибка: введите число.")
 
 def main():
-    print("Calculator")
+    print("Calculator 1.0.0")
     while True:
         show_menu()
         choice = input("Выберите операцию: ")

@@ -41,5 +41,16 @@ def main():
         a = read_number("a = ")
         b = read_number("b = ")
 
+        if choice == "1":
+            result = add(a, b)
+        elif choice == "2":
+            result = subtract(a, b)
+        elif choice == "3":
+            result = multiply(a, b)
+        else:
+            result = divide(a, b)
+
+        print("Результат:", result)
+
 if __name__ == "__main__":
     main()

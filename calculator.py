@@ -10,9 +10,20 @@ def multiply(a, b):
 def divide(a, b):
     return a / b
 
-def main():
-    print("Calculator v1.0")
-    print("Доступные операции появятся позже")
+def show_menu():
+    print("1) Сложение")
+    print("2) Вычитание")
+    print("3) Умножение")
+    print("4) Деление")
+    print("0) Выход")
 
+
+def main():
+    print("Calculator")
+    while True:
+        show_menu()
+        choice = input("Выберите операцию: ")
+        if choice == "0":
+            break
 if __name__ == "__main__":
     main()

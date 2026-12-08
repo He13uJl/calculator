@@ -17,13 +17,29 @@ def show_menu():
     print("4) Деление")
     print("0) Выход")
 
+def read_number(prompt):
+    while True:
+        try:
+            return float(input(prompt))
+        except ValueError:
+            print("Ошибка: введите число.")
 
 def main():
     print("Calculator")
     while True:
         show_menu()
         choice = input("Выберите операцию: ")
+
         if choice == "0":
+            print("До свидания!")
             break
+
+        if choice not in ("1", "2", "3", "4"):
+            print("Неизвестная операция.")
+            continue
+
+        a = read_number("a = ")
+        b = read_number("b = ")
+
 if __name__ == "__main__":
     main()

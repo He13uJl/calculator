@@ -24,6 +24,18 @@ def read_number(prompt):
         except ValueError:
             print("Ошибка: введите число.")
 
+HISTORY = []
+
+def add_to_history(expr):
+    HISTORY.append(expr)
+
+def show_history():
+    if not HISTORY:
+        print("История пуста")
+        return
+    for i, item in enumerate(HISTORY, 1):
+        print(f"{i}. {item}")
+
 def main():
     print("Calculator 1.0.0")
     while True:

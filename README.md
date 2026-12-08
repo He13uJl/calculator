@@ -1,4 +1,4 @@
-# Calculator
+# Calculator (branch B)
 Консольный калькулятор.
 
 ## Версии

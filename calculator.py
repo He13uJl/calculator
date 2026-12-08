@@ -8,6 +8,8 @@ def multiply(a, b):
     return a * b
 
 def divide(a, b):
+    if b == 0:
+        raise ValueError("Деление на ноль невозможно")
     return a / b
 
 def show_menu():
@@ -48,9 +50,16 @@ def main():
         elif choice == "3":
             result = multiply(a, b)
         else:
-            result = divide(a, b)
+            try:
+                result = divide(a, b)
+            except ValueError as e:
+                print("Ошибка:", e)
+                continue
 
         print("Результат:", result)
+
+
+        
 
 if __name__ == "__main__":
     main()
